@@ -1,0 +1,2 @@
+# uygu
+ihracat
